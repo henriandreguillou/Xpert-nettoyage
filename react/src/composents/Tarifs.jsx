@@ -23,7 +23,6 @@ export default function TarifsPage() {
         <div className="tarifs-main-header">
           {/* Logo XN */}
           <div className="brand-logo-area">
-            <div className="brand-letters">XN</div>
             <div className="brand-subtitle">
               XPERT<span className="gold-text">NETTOYAGE</span>
             </div>
@@ -31,13 +30,7 @@ export default function TarifsPage() {
           
           {/* Titre Principal */}
           <h1 className="main-page-title">NOS TARIFS</h1>
-          
-          {/* Badge Circulaire Flottant */}
-          <div className="round-tva-badge">
-            <div className="badge-top">TARIFS</div>
-            <div className="badge-center">TTC</div>
-            <div className="badge-bottom">AUCUNE TVA<br />APPLIQUÉE</div>
-          </div>
+        
         </div>
 
         {/* ================= SECTION 1: CANAPÉS ET FAUTEUILS ================= */}
@@ -111,11 +104,11 @@ export default function TarifsPage() {
           </div>
           <table className="prices-data-table">
             <tbody>
-              <tr><td>Petit tapis (jusqu'à 1,5 m²)</td><td className="price-cell">50 €</td></tr>
-              <tr><td>Moyen tapis (de 1,5 à 4 m²)</td><td className="price-cell">70 €</td></tr>
-              <tr><td>Grand tapis (de 4 à 8 m²)</td><td className="price-cell">90 €</td></tr>
+              <tr><td>Petit tapis (jusqu'à 1,5 m²)</td><td className="price-cell">40 €</td></tr>
+              <tr><td>Moyen tapis (de 1,5 à 4 m²)</td><td className="price-cell">60 €</td></tr>
+              <tr><td>Grand tapis (de 4 à 8 m²)</td><td className="price-cell">80 €</td></tr>
               <tr><td>Très grand tapis (plus de 8 m²)</td><td className="price-cell line-text-bold">à partir de 110 €</td></tr>
-              <tr><td>Moquette (par m²)</td><td className="price-cell">6 €</td></tr>
+              <tr><td>Moquette (par m²)</td><td className="price-cell">10 €</td></tr>
             </tbody>
           </table>
         </div>
